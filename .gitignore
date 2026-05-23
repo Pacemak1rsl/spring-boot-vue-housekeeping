@@ -40,3 +40,16 @@ mvnw.cmd
 # Tools
 apache-maven-*/
 .tools/
+
+# Claude
+.claude/
+
+# Uploads
+uploads/*.png
+uploads/*.jpg
+uploads/*.jpeg
+uploads/*.gif
+uploads/*.webp
+
+# 提示词文件
+*提示词*.md
