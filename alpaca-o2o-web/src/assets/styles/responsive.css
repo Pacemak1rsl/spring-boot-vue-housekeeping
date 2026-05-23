@@ -1,0 +1,164 @@
+@media (max-width: 1260px) {
+  .section-grid-4 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .section-grid-3 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-grid-6 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .admin-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .merchant-grid-6 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .merchant-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 980px) {
+  .page-container {
+    width: min(var(--container-width), calc(100vw - 24px));
+  }
+
+  .split-layout,
+  .account-layout,
+  .split-layout-wide,
+  .section-grid-4,
+  .section-grid-3,
+  .section-grid-2 {
+    grid-template-columns: 1fr;
+  }
+
+  .sticky-card {
+    position: static;
+  }
+
+  .admin-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .merchant-layout,
+  .merchant-login {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-sidebar {
+    position: static;
+    height: auto;
+  }
+
+  .merchant-sidebar {
+    position: static;
+    height: auto;
+  }
+
+  .admin-grid-3,
+  .admin-grid-2,
+  .admin-detail-grid,
+  .admin-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .merchant-grid-3,
+  .merchant-grid-2,
+  .merchant-detail-grid,
+  .merchant-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-login {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-login__brand,
+  .admin-login__card {
+    padding: 28px 20px;
+  }
+
+  .merchant-login__brand,
+  .merchant-login__card {
+    padding: 28px 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-page-shell {
+    padding: 20px 0 40px;
+  }
+
+  .panel-card,
+  .page-banner {
+    padding: 22px 18px;
+  }
+
+  .admin-layout__content,
+  .admin-header {
+    padding: 18px;
+  }
+
+  .merchant-layout__content,
+  .merchant-header,
+  .merchant-apply-shell {
+    padding: 18px;
+  }
+
+  .admin-header,
+  .admin-page__header,
+  .admin-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .merchant-header,
+  .merchant-page__header,
+  .merchant-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-filter-bar .el-input,
+  .admin-filter-bar .el-select,
+  .admin-filter-bar .el-date-editor {
+    width: 100%;
+  }
+
+  .merchant-filter-bar .el-input,
+  .merchant-filter-bar .el-select,
+  .merchant-filter-bar .el-date-editor {
+    width: 100%;
+  }
+
+  .admin-grid-6,
+  .admin-grid-4,
+  .audit-dialog__summary,
+  .admin-cover-list {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-login__brand h1 {
+    font-size: 38px;
+  }
+
+  .merchant-grid-6,
+  .merchant-grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .merchant-login__brand h1 {
+    font-size: 38px;
+  }
+
+  .merchant-login__actions,
+  .merchant-service-form__footer {
+    flex-direction: column;
+  }
+}

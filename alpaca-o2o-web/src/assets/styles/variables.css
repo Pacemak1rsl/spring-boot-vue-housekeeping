@@ -1,0 +1,27 @@
+:root {
+  --color-primary: #2f6bff;
+  --color-primary-soft: #eaf1ff;
+  --color-accent: #ff8a00;
+  --color-success: #18b566;
+  --color-warning: #f6b100;
+  --color-danger: #f56c6c;
+  --color-page: #f6f8fb;
+  --color-card: #ffffff;
+  --color-text: #222222;
+  --color-text-secondary: #666666;
+  --color-text-light: #999999;
+  --color-border: #eaecef;
+  --color-divider: rgba(234, 236, 239, 0.9);
+  --shadow-card: 0 16px 40px rgba(31, 51, 109, 0.08);
+  --shadow-soft: 0 10px 28px rgba(47, 107, 255, 0.1);
+  --shadow-float: 0 20px 40px rgba(18, 28, 45, 0.08);
+  --radius-large: 28px;
+  --radius-medium: 20px;
+  --radius-small: 14px;
+  --font-family-base: "Aptos", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --container-width: 1200px;
+  --transition-base: all 0.25s ease;
+  --gradient-hero: linear-gradient(135deg, #2f6bff 0%, #4f8bff 45%, #7ab1ff 100%);
+  --gradient-card: linear-gradient(135deg, rgba(47, 107, 255, 0.14), rgba(255, 138, 0, 0.08));
+  --gradient-warm: linear-gradient(135deg, #ffaf42 0%, #ff8a00 100%);
+}
